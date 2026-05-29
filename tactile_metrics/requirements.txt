@@ -1,0 +1,4 @@
+numpy>=1.23
+Pillow>=9.0
+opencv-python>=4.6  # optional but recommended; PIL fallback works too
+matplotlib>=3.5     # optional, only needed for --save-plots
